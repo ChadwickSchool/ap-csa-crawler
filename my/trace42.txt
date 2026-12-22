@@ -1,0 +1,9 @@
+// Quest 42: your answers, after the colon on each line. Trace Reach.java in the debugger (Run this file).
+// Do not change Reach.java: the checker works each answer out itself, on your my/level.txt.
+reachable:
+calls:
+third:
+digits(40712):
+fold("crawl"):
+// The challenge:
+search(45):

@@ -1,0 +1,3 @@
+// Quest 26: describe your class the way an AP free response question describes one, before you write it.
+// First what it is and what it keeps track of. Then one line for each constructor and each method:
+// what it takes, what it returns, and what it does. Lines that start with // are not read.

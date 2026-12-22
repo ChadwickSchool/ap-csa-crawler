@@ -70,9 +70,9 @@ Once, the first time only:
 
 ```
 git remote add template https://github.com/ChadwickSchool/ap-csa-crawler.git
-git fetch template --tags
+git fetch template
 git checkout main
-git merge -s ours --allow-unrelated-histories -m "Link template history" baseline
+git merge -s ours --allow-unrelated-histories -m "Link template history" dc75f66
 git push
 ```
 
